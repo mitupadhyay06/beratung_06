@@ -1,0 +1,114 @@
+@use "../../scss/main.scss" as *;
+@use "../../scss/theme/theme.scss" as *;
+@use "../../scss/typography/typography.scss" as *;
+
+footer {
+  padding: 61px 0;
+  background: #2f2a26;
+  @media (max-width: 568px) {
+    padding: 50px 0 80px;
+  }
+  @media (max-width: 1024px) {
+    padding: 35px 0px;
+  }
+  .container-md4 {
+    max-width: 1227px;
+    padding: 0 20px;
+    margin: 0 auto;
+    .grid {
+      display: grid;
+      grid-template-columns: 99px 1fr;
+      gap: 130px;
+      padding: 0 0 100px;
+      border-bottom: 1px solid #ffffff80;
+      @media (max-width: 1024px) {
+        grid-template-columns: 57px 1fr;
+        gap: 50px;
+        padding: 0px 0px 59px;
+      }
+      @media (max-width: 1024px) {
+        .footer-logo {
+          img {
+            max-width: 57px;
+          }
+        }
+      }
+      @media (max-width: 568px) {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 0px 0px 20px;
+      }
+      .all-content-alignment {
+        display: flex;
+        justify-content: space-between;
+        @media (max-width: 568px) {
+          display: grid;
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+        .first {
+          p {
+            @include p-500;
+            @media (max-width: 1024px) {
+              font-size: 10px;
+              font-weight: 500;
+              margin: 0px 0px 10px;
+            }
+            @media (max-width: 568px) {
+              font-size: 20px;
+            }
+          }
+          a {
+            @include a-500;
+            @media (max-width: 1024px) {
+              font-size: 10px;
+              font-weight: 500;
+              line-height: 16px;
+            }
+            @media (max-width: 568px) {
+              font-size: 20px;
+              line-height: 28px;
+            }
+          }
+          .social-link {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 16px 0 0;
+          }
+        }
+        div {
+          a {
+            @include a-500;
+            @media (max-width: 1024px) {
+              font-size: 10px;
+              font-weight: 500;
+              line-height: 16px;
+            }
+            @media (max-width: 568px) {
+              font-size: 20px;
+              line-height: 28px;
+            }
+          }
+        }
+      }
+    }
+    .copy-right {
+      padding: 20px 0 0;
+      @media (max-width: 1024px) {
+        padding: 11px 0 0;
+      }
+      p {
+        @include p-500;
+        margin: 0;
+        @media (max-width: 1024px) {
+          font-size: 10px;
+          font-weight: 500;
+        }
+        @media (max-width: 568px) {
+          font-size: 14px;
+        }
+      }
+    }
+  }
+}

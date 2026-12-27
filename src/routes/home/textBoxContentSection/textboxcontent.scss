@@ -1,0 +1,164 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/theme/theme.scss" as *;
+@use "../../../scss/typography/typography.scss" as *;
+
+.textboxcontent {
+  padding: 120px 0 69px;
+  @media (max-width: 1024px) {
+    padding: 94px 0 23px;
+  }
+  @media (max-width: 568px) {
+    padding: 94px 0px 35px;
+  }
+  .container-md {
+    max-width: 1300px;
+    padding: 0 20px;
+    margin: 0 auto;
+    .grid {
+      display: grid;
+      padding: 0 0 93px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 30px;
+      @media (max-width: 1024px) {
+        gap: 16px;
+        padding: 0 0 39px;
+      }
+      @media (max-width: 568px) {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        padding: 0px 0px 60px;
+      }
+      .grid-items {
+        display: grid;
+        grid-template-columns: 64px 1fr;
+        gap: 17px;
+        align-items: center;
+        @media (max-width: 1024px) {
+          grid-template-columns: 37px 1fr;
+          gap: 9px;
+        }
+        .icons {
+          width: 64px;
+          height: 64px;
+          border-radius: 10px;
+          background: #d2fb95;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          @media (max-width: 1024px) {
+            width: 37px;
+            height: 37px;
+            border-radius: 5px;
+          }
+        }
+        div {
+          h3 {
+            @include text-41;
+            @media (max-width: 1024px) {
+              font-size: 21.985px;
+              font-weight: 600;
+              letter-spacing: -1.199px;
+            }
+            @media (max-width: 568px) {
+              font-size: 23.985px;
+              font-weight: 600;
+              letter-spacing: -1.199px;
+            }
+          }
+          p {
+            @include text-16;
+            @media (max-width: 1024px) {
+              font-size: 9.257px;
+              font-weight: 500;
+              letter-spacing: -0.463px;
+            }
+            @media (max-width: 568px) {
+              font-size: 12px;
+              font-weight: 500;
+              letter-spacing: -0.463px;
+              br {
+                display: none;
+              }
+            }
+          }
+        }
+      }
+    }
+    .text {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      @media(max-width:568px){
+        display:grid;
+        grid-template-columns:1fr;
+        gap:10px;
+      }
+      div {
+        p {
+          @include text-24;
+          @media (max-width: 1024px) {
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: -0.6px;
+            max-width: 203px;
+            margin: 0 0 15px;
+          }
+          @media (max-width: 568px) {
+            font-size: 14px;
+          }
+        }
+        h2 {
+          @include text-38;
+          @media (max-width: 1024px) {
+            color: #000;
+            font-size: 22px;
+            max-width: 380px;
+            font-weight: 500;
+          }
+        }
+      }
+      a {
+        .btn-style {
+          color: #000;
+          display: flex;
+          align-items: center;
+          width: fit-content;
+          font-size: 20px;
+          font-weight: 600;
+          cursor: pointer;
+          letter-spacing: -1px;
+          border: 1px solid #000;
+          transition: 0.3s ease-in-out;
+          @media (max-width: 1024px) {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: -0.6px;
+          }
+          @media (max-width: 568px) {
+            margin-left: auto;
+            font-size: 14px;
+          }
+          .text {
+            padding: 10px 20px;
+            border-right: 1px solid #000;
+            @media (max-width: 1024px) {
+              padding: 5px 11px;
+            }
+          }
+          .arrow {
+            padding: 10px;
+            @media (max-width: 1024px) {
+              padding-bottom: 5px;
+              img {
+                max-width: 13px;
+              }
+            }
+          }
+        }
+      }
+      .btn-style:hover {
+        transform: scale(1.04);
+      }
+    }
+  }
+}

@@ -1,0 +1,84 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/theme/theme.scss" as *;
+@use "../../../scss/typography/typography.scss" as *;
+
+.imagetextbox {
+  position: relative;
+  .img {
+    display: block;
+    object-position: top;
+    height: 730px;
+    width: 100%;
+    @media (max-width: 568px) {
+      height: 390px;
+    }
+    @media(max-width:1024px){
+      height:422px;
+    }
+  }
+  .white-round {
+    position: absolute;
+    top: -50px;
+    right: 100px;
+    @media (max-width: 1024px) {
+      right: 57px;
+      top: -24px;
+    }
+    @media (max-width: 568px) {
+      display: none;
+    }
+    img {
+      display: block;
+      max-width: 100px;
+      cursor: pointer;
+      @media (max-width: 1024px) {
+        max-width: 55px;
+      }
+    }
+  }
+  .box-alignment {
+    background-repeat: no-repeat;
+    background-size: cover;
+    max-width: 625px;
+    width: 100%;
+    position: absolute;
+    right: 75px;
+    padding: 108px 20px 77px;
+    bottom: -60px;
+    background-image: url(../../../assets/images/background.png);
+    @media (max-width: 1024px) {
+      max-width: 361px;
+      padding: 62px 20px 40px;
+    }
+    @media (max-width: 568px) {
+      right: 20px;
+      max-width: 360px;
+    }
+    .sub-box {
+      max-width: 303px;
+      margin: 0 auto;
+      @media (max-width: 1024px) {
+        max-width: 175px;
+      }
+      .icons {
+        padding: 0 0 42px;
+        @media (max-width: 1024px) {
+          padding: 0 0 24px;
+          img {
+            max-width: 37px;
+          }
+        }
+      }
+      p {
+        @include text-30;
+        max-width: 303px;
+        @media (max-width: 1024px) {
+          font-size: 18px;
+          font-weight: 400;
+          letter-spacing: -0.9px;
+          max-width: 175px;
+        }
+      }
+    }
+  }
+}

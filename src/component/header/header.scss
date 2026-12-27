@@ -1,0 +1,76 @@
+@use "../../scss/main.scss" as *;
+@use "../../scss/theme/theme.scss" as *;
+@use "../../scss/typography/typography.scss" as *;
+
+header {
+  background: $bg-color;
+  padding: 20px 0;
+  .container {
+    max-width: 1300px;
+    padding: 0 20px;
+    margin: 0 auto;
+    .header-alignment {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      @media (max-width: 1024px) {
+        .logo {
+          img {
+            max-width: 36px;
+          }
+        }
+      }
+      .menu-alignment {
+        display: flex;
+        gap: 40px;
+        align-items: center;
+        a {
+          @include text-15;
+          @media (max-width: 1024px) {
+            display: none;
+          }
+        }
+        a:hover {
+          transform: scale(1.1);
+        }
+        .btn {
+          border: 1px solid $color-black;
+          color: $color-black;
+          cursor: pointer;
+          display: flex;
+          align-items: center;
+          transition: 0.3s ease-in-out;
+          .text {
+            padding: 13px 20px;
+            border-right: 1px solid;
+            @include text-15;
+            @media (max-width: 1024px) {
+              padding: 7px 11px;
+              color: #000;
+              font-size: 8.688px;
+              font-style: normal;
+              font-weight: 600;
+              line-height: normal;
+              letter-spacing: -0.434px;
+            }
+          }
+          .arrowicon {
+            padding: 10px;
+            img{
+              max-width: 21px;
+            }
+            @media (max-width: 1024px) {
+              padding: 5px;
+              img {
+                max-width: 13px;
+              }
+            }
+          }
+        }
+        .btn:hover {
+          transform: scale(1.04);
+        }
+      }
+    }
+  }
+}

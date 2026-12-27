@@ -1,0 +1,28 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/theme/theme.scss" as *;
+@use "../../../scss/typography/typography.scss" as *;
+
+.text-img {
+  position: fixed;
+  top: 40%;
+  z-index: 99;
+  //   transform: translateY(-50%);
+  right: 0;
+  a {
+    img {
+      cursor: pointer;
+      @media (max-width: 1024px) {
+        max-width: 120px;
+      }
+      @media (max-width: 568px) {
+        display: none;
+      }
+    }
+  }
+  .sec-image {
+    display: none;
+    @media (max-width: 568px) {
+      display: inline;
+    }
+  }
+}

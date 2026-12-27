@@ -1,0 +1,171 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/theme/theme.scss" as *;
+@use "../../../scss/typography/typography.scss" as *;
+
+.wusstestdu {
+  padding: 66px 0 78px;
+  @media (max-width: 1024px) {
+    padding: 38px 0 22px;
+  }
+  @media (max-width: 568px) {
+    padding: 30px 0 41px;
+  }
+  .container-md3 {
+    max-width: 1308px;
+    padding: 0 20px;
+    margin: 0 auto;
+    .grid {
+      display: grid;
+      gap: 50px;
+      grid-template-columns: 597px 1fr;
+      @media (max-width: 1024px) {
+        grid-template-columns: 345px 1fr;
+        gap: 20px;
+      }
+      @media (max-width: 576px) {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+      .grid-items {
+        .text-style {
+          p {
+            @include span-30;
+            @media (max-width: 1024px) {
+              font-size: 22px;
+              font-weight: 500;
+              margin: 0 0 15px;
+              letter-spacing: -1.1px;
+            }
+            @media (max-width: 568px) {
+              font-size: 16px;
+              font-weight: 500;
+              letter-spacing: -0.8px;
+            }
+          }
+          h2 {
+            @include text-38;
+            max-width: 520px;
+            margin: 0 0 100px;
+            @media (max-width: 1024px) {
+              max-width: 306px;
+              color: #000;
+              font-size: 20px;
+              font-weight: 500;
+              margin: 0 0 50px;
+            }
+            @media (max-width: 576px) {
+              // max-width: 100%;
+              margin: 0 0 30px;
+            }
+            @media (max-width: 568px) {
+              margin: 0 0 50px;
+            }
+          }
+          .btn-style {
+            color: #000;
+            display: flex;
+            align-items: center;
+            width: fit-content;
+            font-size: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            letter-spacing: -1px;
+            border: 1px solid #000;
+            @media (max-width: 1024px) {
+              font-size: 12px;
+              font-weight: 600;
+              letter-spacing: -0.6px;
+            }
+            .text {
+              padding: 10px 20px;
+              border-right: 1px solid #000;
+              @media (max-width: 1024px) {
+                padding: 5px 11px;
+              }
+            }
+            .arrow {
+              padding: 10px;
+              @media (max-width: 1024px) {
+                padding: 5px;
+                img {
+                  max-width: 13px;
+                }
+              }
+            }
+          }
+        }
+        .white-box {
+          border-left: 2px solid #888;
+          background: #fff;
+          padding: 23px 40px;
+          margin: 0 0 30px;
+          transition: .3s ease-in-out;
+          @media (max-width: 1024px) {
+            padding: 20px;
+            margin: 0 0 17px;
+          }
+          @media (max-width: 568px) {
+            padding: 15px 23px;
+          }
+          .alignment {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            h3 {
+              @include h3-30;
+              @media (max-width: 1024px) {
+                font-size: 16px;
+                font-weight: 500;
+                letter-spacing: -0.8px;
+              }
+              @media (max-width: 568px) {
+                font-size: 18px;
+              }
+            }
+            .icons {
+              border-radius: 76px;
+              border: 1px solid #dbdbdb;
+              background: #fff;
+              min-width: 67px;
+              min-height: 67px;
+              width: 67px;
+              height: 67px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              cursor: pointer;
+              transition: 0.3s ease-in-out;
+              @media (max-width: 1024px) {
+                width: 38px;
+                min-width: 38px;
+                height: 38px;
+                min-height: 38px;
+                img {
+                  max-width: 20px;
+                }
+              }
+            }
+          }
+          .cursor-hover {
+            display: none;
+            transition: .3s ease-in-out;
+            p {
+              color: rgb(142, 137, 133);
+              max-width: calc(100% - 100px);
+              font-size: 14px;
+              font-weight: 600;
+              line-height: 23px;
+              margin: 5px 0px 0px;
+            }
+          }
+        }
+        .white-box:hover {
+          border-left: 2px solid #d2fb95;
+          .cursor-hover {
+            display: block;
+          }
+        }
+      }
+    }
+  }
+}

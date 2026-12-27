@@ -1,0 +1,157 @@
+@use '../theme/theme.scss' as *;
+
+@mixin text-15 {
+  display: block;
+  cursor: pointer;
+  color: $color-black;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.75px;
+  transition: 0.3s ease-in-out;
+}
+@mixin text-68 {
+  color: $color-black;
+  font-size: 68.215px;
+  font-weight: 400;
+  margin: 0 0 10px;
+  line-height: 56px;
+  letter-spacing: -3.411px;
+}
+@mixin text-26 {
+  color: $color-black;
+  font-size: 26px;
+  font-weight: 600;
+  line-height: 56px;
+  letter-spacing: -1.3px;
+}
+@mixin text-30 {
+  color: $color-black;
+  font-size: 30px;
+  font-weight: 400;
+  letter-spacing: -1.5px;
+}
+@mixin text-41 {
+  color: $color-black;
+  font-size: 41.457px;
+  font-weight: 600;
+  letter-spacing: -2.073px;
+}
+@mixin text-16 {
+  color: $color-gray200;
+  font-size: 16px;
+  font-weight: 500;
+  letter-spacing: -0.8px;
+}
+@mixin text-24 {
+  color: $color-gray200;
+  font-size: 24px;
+  max-width: 426px;
+  margin: 0 0 27px;
+  font-weight: 500;
+  letter-spacing: -1.2px;
+}
+@mixin text-38 {
+  color: $color-black;
+  font-size: 38.442px;
+  max-width: 723px;
+  font-weight: 500;
+}
+@mixin text-36 {
+  color: #6f6a66;
+  font-size: 36.667px;
+  font-weight: 600;
+  letter-spacing: -1.833px;
+}
+@mixin p-16 {
+  margin: 0 0 20px;
+  color: #8e8985;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 19px;
+  letter-spacing: -0.8px;
+}
+@mixin text-20 {
+  padding: 10px 20px;
+  border-right: 1px solid $border-white;
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+@mixin span-30 {
+  display: block;
+  color: $color-gray200;
+  font-size: 30.031px;
+  margin: 0 0 27px;
+  font-weight: 500;
+  letter-spacing: -1.502px;
+}
+@mixin h3-20 {
+  color: #898989;
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0 0 23px;
+  letter-spacing: -1px;
+}
+@mixin text-14 {
+  color: #8e8985;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 27px;
+  letter-spacing: -0.7px;
+}
+@mixin span-15 {
+  display: block;
+  color: #152002;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 17px;
+  letter-spacing: 0px;
+}
+@mixin h3-30 {
+  color: $color-gray200;
+  font-size: 30.031px;
+  font-weight: 500;
+  letter-spacing: -1.502px;
+}
+@mixin p-400 {
+  font-size: 16px;
+  line-height: 100%;
+  color: $color-black;
+  margin: 22px 0 0;
+  font-weight: 400;
+  letter-spacing: 0px;
+}
+@mixin h2-32 {
+  color: $color-black;
+  font-size: 32px;
+  font-weight: 500;
+  max-width: 895px;
+}
+@mixin p-14 {
+  color: #8e8985;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 24px;
+}
+@mixin span-13 {
+  display: block;
+  color: #8e8985;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 31px;
+}
+@mixin p-500 {
+  color: #888;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 16px;
+}
+@mixin a-500 {
+  display: block;
+  cursor: pointer;
+  color: #888;
+  font-size: 16px;
+  text-decoration: none;
+  font-weight: 500;
+  line-height: 26px;
+}

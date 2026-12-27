@@ -1,0 +1,61 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/theme/theme.scss" as *;
+@use "../../../scss/typography/typography.scss" as *;
+
+.hero {
+  padding: 120px 0 270px;
+  background: #d2fb95;
+  position: relative;
+  @media (max-width: 1024px) {
+    padding: 69px 0 120px;
+  }
+  @media (max-width: 568px) {
+    padding: 60px 0 80px;
+  }
+  .privat-icon {
+    position: absolute;
+    bottom: -20px;
+    z-index: 9;
+    left: 86px;
+    @media (max-width: 568px) {
+      left: 20px;
+    }
+
+    a {
+      text-decoration: none;
+      img {
+        display: block;
+        cursor: pointer;
+        @media (max-width: 568px) {
+          max-width: 100px;
+        }
+      }
+    }
+  }
+  .container-md {
+    max-width: 1300px;
+    padding: 0 20px;
+    margin: 0 auto;
+    .text-style {
+      h1 {
+        @include text-68;
+        @media (max-width: 1024px) {
+          font-size: 39.508px;
+          line-height: 134.3%;
+          letter-spacing: -1.975px;
+          margin: 0px;
+        }
+      }
+      p {
+        @include text-26;
+        @media (max-width: 1024px) {
+          font-size: 23px;
+          font-weight: 600;
+          max-width: 640px;
+          line-height: 134.3%;
+          letter-spacing: -1.15px;
+        }
+      }
+    }
+  }
+}
